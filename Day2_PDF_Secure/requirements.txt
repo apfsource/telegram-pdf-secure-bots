@@ -1,4 +1,0 @@
-python-telegram-bot>=20.0
-pikepdf
-PyPDF2
-python-dotenv
